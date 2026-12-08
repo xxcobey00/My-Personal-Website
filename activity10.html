@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skating Animals Transition</title>
+    <style>
+        
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background-color: #000;
+            font-family: Arial, sans-serif;}
+
+        .scene-container {
+            position: relative;
+            width: 100%;
+            height: 100vh;
+            background: url('hi.jpg') no-repeat center center;
+            background-size: cover;
+        }
+
+        
+        .animal {
+            position: absolute;
+            height: 320px; /* INCREASED SIZE TO 320px (MUCH BIGGER) */
+            width: auto;
+            z-index: 10;
+        }
+
+        
+        .skaters {
+            bottom: 5%; /* Pushed slightly lower to fit the larger size on the road */
+            right: -400px; /* Adjusted starting point for larger image width */
+            animation: skateLeft 8s linear infinite;
+        }
+
+        
+        .dog-skating {
+            bottom: 5%; 
+            right: -400px;
+            /* Changed animation duration to 6.5s to make it faster than the cat */
+            animation: skateLeft 6.5s linear infinite;
+            animation-delay: 2.5s; /* Delay keeps it from starting on top of the cat */
+        }
+
+        
+        .parrot {
+            top: 10%; /* Lifted slightly higher for the extra size */
+            left: -400px;
+            animation: flyRight 6s linear infinite;
+        }
+
+        /* Keyframes for Cat & Dog (Right to Left) */
+        @keyframes skateLeft {
+            0% {
+                transform: translateX(0);
+            }
+            100% {
+                /* Extended travel distance to clear the larger widths off-screen */
+                transform: translateX(calc(-100vw - 800px)); 
+            }
+        }
+
+        /* Keyframes for Parrot (Left to Right) */
+        @keyframes flyRight {
+            0% {
+                transform: translateX(0);
+            }
+            100% {
+                /* Extended travel distance to clear the larger width off-screen */
+                transform: translateX(calc(100vw + 800px));
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="scene-container">
+        <!-- Parrot flying from left to right -->
+        <img src="parrot.gif" 
+             alt="Parrot Flying" 
+             class="animal parrot">
+
+        <!-- Cat skating from right to left -->
+        <img src="skate.gif" 
+             alt="Cat Skating" 
+             class="animal skaters">
+
+        <!-- Dog skating from right to left -->
+        <img src="dog.gif" 
+             alt="Dog Skating" 
+             class="animal dog-skating">
+
+    </div>
+
+</body>
+</html>
+

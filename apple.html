@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY VISUAL ARTS GALLERY</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f7f6;
+            color: #333;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 10px;
+            background-color: #4a5d2f;
+            color: white;
+            border-radius: 8px;
+        }
+
+        /* Layout Grid para sa 5 Larawan */
+        .gallery-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .gallery-card {
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 10px;
+            width: calc(33.333% - 20px); /* Tatlong card kada linya sa desktop */
+            min-width: 250px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            box-sizing: border-box;
+            text-align: center;
+        }
+
+        .gallery-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 6px;
+            background-color: #e0e0e0; /* Gray placeholder habang wala pang picture */
+        }
+
+        .gallery-card p {
+            margin: 10px 0 0 0;
+            font-weight: bold;
+            color: #4a5d2f;
+        }
+
+        /* Responsive Mobile Layout: Isang card kada linya kapag maliit ang screen */
+        @media (max-width: 600px) {
+            .gallery-card {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>MY VISUAL ARTS GALLERY</h1>
+        <p>My five collection of arts</p>
+    </header>
+
+    <div class="gallery-container">
+        <!-- Larawan 1 -->
+        <div class="gallery-card">
+            <img src="apple.png" alt="Larawan 1">
+            <p>Apple fruit</p>
+        </div>
+
+        <!-- Larawan 2 -->
+        <div class="gallery-card">
+            <img src="poster.png" alt="Larawan 2">
+            <p>Nutrition poster </p>
+        </div>
+
+        <!-- Larawan 3 -->
+        <div class="gallery-card">
+            <img src="emoji.png" alt="Larawan 3">
+            <p>emoji emotion shade</p>
+        </div>
+
+        <!-- Larawan 4 -->
+        <div class="gallery-card">
+            <img src="emotion face.png" alt="Larawan 4">
+            <p>4 types of emotion</p>
+        </div>
+
+        <!-- Larawan 5 -->
+        <div class="gallery-card">
+            <img src="computer.png" alt="Larawan 5">
+            <p>Computer</p>
+        </div>
+    </div>
+
+</body>
+</html>

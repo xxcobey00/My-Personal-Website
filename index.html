@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+header, footer {
+      background: #708238;
+      color: white;
+      text-align: center;
+      padding: 15px;
+     }
+
+/* Ang sidebar background container ay puti/light gray para magsilbing outer border */
+nav.sidebar {
+      width: 150px;
+      background: #f1f4ec;
+      padding: 10px;
+      box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+}
+
+/* Ang inner list elements ang nagsisilbing solid green box layout sa loob */
+nav.sidebar ul {
+      list-style: none;
+      padding: 15px 10px;
+      background-color: #4a5d2f;
+      overflow: visible;
+      border-radius: 4px;
+}
+
+nav.sidebar li {
+      float: none;
+      margin-bottom: 12px;
+      text-align: center;
+}
+
+nav.sidebar li:last-child {
+      margin-bottom: 0;
+}
+
+/* Malinis na puting teksto para litaw sa loob ng green box layout */
+nav.sidebar a {
+     text-decoration: none;
+     color: white;
+     font-weight: bold;
+     cursor: pointer;
+     display: block;
+}
+
+nav.sidebar a:hover {
+     color: #dcedc8;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #4a5d2f;
+}
+
+li {
+  float: left;
+}
+
+li a,.dropbtn {
+    display: inline-block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+li a:hover,.dropdown:hover .dropbtn {
+   background-color: #879852;
+}
+
+.dropdown-content {
+   display: none;
+   position: absolute;
+   background-color:
+   #708238;
+   min-width: 160px;
+   z-index: 10;
+}
+
+.dropdown-content a {
+   color: white;
+   padding: 12px 16px;
+   text-decoration: none;
+   display: block;
+   text-align: left;
+}
+
+.dropdown-content a:hover {
+   background-color: #98a86a;}
+
+.dropdown:hover .dropdown-content {
+display: block;
+}
+
+main.content {
+flex: 1;
+padding: 20px;
+background: #fdfdfd;
+overflow-y: auto;
+}  
+
+.container {
+     flex: 1;
+     display: flex;
+     height: 75%;
+}
+
+</style>
+</head>
+<body>
+<header>
+<h2>SDIHS</h2>
+<h4>Santo Domingo Integrated Highschool</h4>
+<p>Brgy. Sto. Domingo, City of Santa Rosa, Laguna </p>
+</header>
+
+<ul>
+<!-- Kapag kinlik ang Home, babalik ang Welcome text screen -->
+<li><a onclick="loadContent('home')">Home</a></li>
+
+<li class="dropdown">
+<a href="javascript:void(0)" class="dropbtn">Term 1</a>
+<div class="dropdown-content">
+  <a href="apple.html">Visual arts</a>
+</div>
+</li>
+
+<li class="dropdown">
+<a href="javascript:void(0)" class="dropbtn">Term 2</a>
+<div class="dropdown-content">
+  <a href="activity1.html">ACTIVITY 1</a>
+
+  <a href="activity2.html">ACTIVITY 2</a>
+
+  <a href="activity3.html">ACTIVITY 3</a>
+
+  <a href="activity4.html">ACTIVITY 4</a>
+
+  <a href="activity5.html">ACTIVITY 5</a>
+
+  <a href="activity6.html">ACTIVITY 6</a>
+
+  <a href="activity7.html">ACTIVITY 7</a>
+
+  <a href="activity8.html">ACTIVITY 8</a>
+
+  <a href="activity9.html">ACTIVITY 9</a>
+
+  <a href="activity10.html">ACTIVITY 10</a>
+</div>
+</li>
+
+<li class="dropdown">
+<a href="javascript:void(0)" class="dropbtn">Term 3</a>
+<div class="dropdown-content">
+  <a href="javascript:void(0)">Coming Soon</a>
+</div>
+</li>
+
+<!-- Fixed: Nakakabit na rito ang Facebook link mo at magbubukas sa bagong tab -->
+<li><a href="https://www.facebook.com/share/1BX8qaXJAk/" target="_blank">About</a></li>
+</ul>
+
+<div class="container">
+<nav class="sidebar">
+<ul>
+<li><a onclick="loadContent('mission')">Mission</a></li>
+<li><a onclick="loadContent('info1')">Vision</a></li>
+<li><a onclick="loadContent('info2')">Core Values</a></li>
+<li><a onclick="loadContent('info3')">Philosophy</a></li>
+</ul>
+</nav>
+
+<main class="content" id="main-content">
+   <h3>Welcome to my SDIHS E-Portfolio</h3>
+   <p>This E-Portfolio serves as a complete compilation of my outputs, performance tasks, and learning activities at Santo Domingo Integrated High School. Every page and section here is organized to show my progress and serve as proof that I have diligently completed the required activities throughout the school year as a student of Grade 10 - Pulag. Feel free to navigate through Term 1 and Term 2 in the menu above to view my finished works, or use the sidebar on the left to explore our school's Mission, Vision, Core Values, and Philosophy.</p>
+</main>
+</div>
+
+<footer>
+<p>&copy; batang Santo likas na mabait, matalino, at aktibo /10 pulag</p>
+</footer>
+
+<script>
+  function loadContent(section) {
+   const contentArea = document.getElementById('main-content');
+  
+   if (section === 'home') {
+     contentArea.innerHTML = `
+      <h3>Welcome to my SDIHS E-Portfolio</h3>
+      <p>This E-Portfolio serves as a complete compilation of my outputs, performance tasks, and learning activities at Santo Domingo Integrated High School. Every page and section here is organized to show my progress and serve as proof that I have diligently completed the required activities throughout the school year as a student of Grade 10 - Pulag. Feel free to navigate through Term 1 and Term 2 in the menu above to view my finished works, or use the sidebar on the left to explore our school's Mission, Vision, Core Values, and Philosophy.</p>`;
+   }
+   else if (section === 'mission') {
+     contentArea.innerHTML = `
+      <h2>Our Mission</h2>
+      <p>To protect and promote the right of every Filipino to quality, equitable, culture-based, and complete basic education where:</p>
+      <ul>
+        <li><strong>Students</strong> learn in a child-friendly, gender-sensitive, safe, and motivating environment.</li>
+        <li><strong>Teachers</strong> facilitate learning and constantly nurture every learner.</li>
+        <li><strong>Administrators and staff</strong>, as stewards of the institution, ensure an enabling and supportive environment for effective learning to happen.</li>
+        <li><strong>Family, community, and other stakeholders</strong> are actively engaged and share responsibility for developing life-long learners.</li>
+      </ul>`;
+   }
+   else if (section === 'info1') {
+     contentArea.innerHTML = `
+      <h2>Our Vision</h2>
+      <p>We dream of Filipinos who passionately love their country and whose values and competencies enable them to realize their full potential and contribute meaningfully to building the nation.</p>
+      <p>As a learner-centered public institution, the Department of Education continuously improves itself to better serve its stakeholders.</p>`;
+   }
+   else if (section === 'info2') {
+     contentArea.innerHTML = `
+      <h2>Core Values</h2>
+      <p style="font-size: 1.1em; line-height: 1.8;">
+        <strong>Maka-Diyos</strong><br>
+        <strong>Maka-tao</strong><br>
+        <strong>Makakalikasan</strong><br>
+        <strong>Makabansa</strong>
+      </p>`;
+   }
+   else if (section === 'info3') {
+     contentArea.innerHTML = `
+      <h2>Philosophy</h2>
+      <p>Every student of Santo Domingo Integrated High School is molded to embody excellence and integrity. We believe in nurturing learners who are not only academically competent but also socially responsible leaders of tomorrow.</p>
+      <p><em>"Batang Santo: Likas na mabait, matalino, at aktibo!"</em></p>`;
+   }
+}
+</script>
+</body>
+</html>
